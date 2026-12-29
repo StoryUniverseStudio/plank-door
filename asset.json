@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "plank-door",
+  "title": "Plank door",
+  "description": "An adjustable oak plank door for Blender, with its frame, strap hinges, thumb latch and lock plate, in the plain style of about 1800.",
+  "version": "1.0.0",
+  "type": "assembly",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/plank-door",
+  "tags": [
+    "1800s",
+    "building",
+    "door",
+    "hinge",
+    "iron",
+    "latch",
+    "oak",
+    "wood"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  },
+  "dependencies": {
+    "open": {
+      "StoryUniverseStudio/forged-iron": "1.1.3",
+      "StoryUniverseStudio/wood-oak": "1.0.5",
+      "StoryUniverseStudio/wood-pine": "1.0.2",
+      "StoryUniverseStudio/wood-pine-aged": "1.0.0"
+    },
+    "build": {
+      "StoryUniverseStudio/forged-iron": "1.1.3",
+      "StoryUniverseStudio/metal-bar": "1.0.2",
+      "StoryUniverseStudio/metal-fastener": "1.0.3",
+      "StoryUniverseStudio/metal-latch": "1.0.0",
+      "StoryUniverseStudio/metal-lock": "1.1.2",
+      "StoryUniverseStudio/metal-strap": "1.2.2",
+      "StoryUniverseStudio/wood-oak": "1.0.5",
+      "StoryUniverseStudio/wood-pine-aged": "1.0.0",
+      "StoryUniverseStudio/wooden-board": "1.3.0"
+    }
+  },
+  "release_files": {
+    "Plank door - Hero.blend": {
+      "size": 241933210,
+      "sha256": "76fdd2a6cd42ef6f8bd18db4e22b5bffc274022ee1e0b5baeb33159dc2e454cc"
+    }
+  }
+}
