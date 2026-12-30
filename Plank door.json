@@ -1,0 +1,714 @@
+{
+  "recipe": 1,
+  "name": "Plank door",
+  "size": 0.2,
+  "controls": [
+    {"name": "Wall thickness", "as": "D", "default": 0.13, "min": 0.1, "max": 0.6, "unit": "m"},
+    {"name": "Width", "as": "W", "default": 0.86, "min": 0.55, "max": 1.4, "unit": "m", "about": "The opening inside the frame"},
+    {"name": "Height", "as": "H", "default": 1.9, "min": 1.5, "max": 2.8, "unit": "m", "about": "The opening inside the frame"},
+    {"name": "Open", "as": "A", "default": 0.0, "min": 0, "max": 1.919862, "unit": "rad", "about": "Swings the door into the room"}
+  ],
+  "parts": {
+    "Wooden board": "wooden-board/Wooden board",
+    "Metal fastener": "metal-fastener/Metal fastener",
+    "Metal strap": "metal-strap/Metal strap",
+    "Metal bar": "metal-bar/Metal bar",
+    "Metal latch": "metal-latch/Metal latch",
+    "Metal lock": "metal-lock/Metal lock",
+    "Keyhole cutter": "metal-lock/Metal lock",
+    "Weather side": "weather-side/Weather side"
+  },
+  "materials": {
+    "Oak": "wood-oak/Oak wood",
+    "Oak end grain": "wood-oak/Oak wood",
+    "Forged iron": "forged-iron/Forged iron",
+    "Half-weathered pine": "wood-pine-aged/Aged pine",
+    "Half-weathered pine end grain": "wood-pine-aged/Aged pine",
+    "Weathered pine": "wood-pine-aged/Aged pine",
+    "Weathered pine end grain": "wood-pine-aged/Aged pine",
+    "Indoor pine": "wood-pine-aged/Aged pine",
+    "Indoor pine end grain": "wood-pine-aged/Aged pine"
+  },
+  "places": [{"name": "leaf", "at": ["=-W/2-0.013", "=-D/2+0.002-0.024-0.005885-0.0045", 0], "turn": [0, 0, "=-A"]}],
+  "pieces": [
+    {
+      "name": "board 1",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*0.5-(-W/2-0.013)", "=-D/2+0.002+0.014-(-D/2+0.002-0.024-0.005885-0.0045)", "=H/2+0.002"],
+      "x": [0, 0, 1],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {
+        "Length": "=H-0.012",
+        "Width": "=(W-0.008)/4-0.0015",
+        "Thickness": 0.028,
+        "Edge radius": 0.0022,
+        "Seed": 20,
+        "Edge wear": 0.6,
+        "Cracks": 0.45,
+        "Warp": 0.08,
+        "Tool marks": 0.6
+      },
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "board 2",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*1.5-(-W/2-0.013)", "=-D/2+0.002+0.014-(-D/2+0.002-0.024-0.005885-0.0045)", "=H/2+0.002"],
+      "x": [0, 0, 1],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {
+        "Length": "=H-0.012",
+        "Width": "=(W-0.008)/4-0.0015",
+        "Thickness": 0.028,
+        "Edge radius": 0.0022,
+        "Seed": 21,
+        "Edge wear": 0.6,
+        "Cracks": 0.45,
+        "Warp": 0.08,
+        "Tool marks": 0.6
+      },
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "board 3",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*2.5-(-W/2-0.013)", "=-D/2+0.002+0.014-(-D/2+0.002-0.024-0.005885-0.0045)", "=H/2+0.002"],
+      "x": [0, 0, -1],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {
+        "Length": "=H-0.012",
+        "Width": "=(W-0.008)/4-0.0015",
+        "Thickness": 0.028,
+        "Edge radius": 0.0022,
+        "Seed": 20,
+        "Edge wear": 0.6,
+        "Cracks": 0.45,
+        "Warp": 0.08,
+        "Tool marks": 0.6
+      },
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "board 4",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*3.5-(-W/2-0.013)", "=-D/2+0.002+0.014-(-D/2+0.002-0.024-0.005885-0.0045)", "=H/2+0.002"],
+      "x": [0, 0, -1],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {
+        "Length": "=H-0.012",
+        "Width": "=(W-0.008)/4-0.0015",
+        "Thickness": 0.028,
+        "Edge radius": 0.0022,
+        "Seed": 21,
+        "Edge wear": 0.6,
+        "Cracks": 0.45,
+        "Warp": 0.08,
+        "Tool marks": 0.6
+      },
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"},
+      "then": [{"cut": "keyhole cutter"}]
+    },
+    {
+      "name": "batten 1",
+      "on": "leaf",
+      "at": ["=0-(-W/2-0.013)", "=-D/2+0.002-0.012-(-D/2+0.002-0.024-0.005885-0.0045)", 0.26],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": "=W-0.06", "Width": 0.135, "Thickness": 0.024, "Edge radius": 0.005, "Seed": 30, "Edge wear": 0.7, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "nail 1",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*0.5+-((W-0.008)/4)*0.27+0.001475-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.2263615],
+      "turn": [-1.570799, 1.624763, -1.074792e-06],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 2",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*0.5+(W-0.008)/4*0.27+0.005309-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.2993786],
+      "turn": [-1.570796, 1.636622, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 3",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*1.5+-((W-0.008)/4)*0.27+-0.005652-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.2275469],
+      "turn": [-1.570796, -2.92411, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 4",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*1.5+(W-0.008)/4*0.27+0.001788-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.2929057],
+      "turn": [-1.570796, 0.6255302, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 5},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 5",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*2.5+-((W-0.008)/4)*0.27+-0.000371-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.2243501],
+      "turn": [-1.570797, -1.548477, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 6",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*2.5+(W-0.008)/4*0.27+0.000887-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.2937338],
+      "turn": [-1.570796, -0.08235711, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 7",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*3.5+-((W-0.008)/4)*0.27+-0.002646-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.2261258],
+      "turn": [-1.570796, 0.5285363, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 8",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*3.5+(W-0.008)/4*0.27+-0.004085-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.2931101],
+      "turn": [-1.570796, 1.277102, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "batten 2",
+      "on": "leaf",
+      "at": ["=0-(-W/2-0.013)", "=-D/2+0.002-0.012-(-D/2+0.002-0.024-0.005885-0.0045)", 1.055],
+      "x": [-1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": "=W-0.06", "Width": 0.135, "Thickness": 0.024, "Edge radius": 0.005, "Seed": 30, "Edge wear": 0.7, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "nail 9",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*0.5+-((W-0.008)/4)*0.27+0.001409-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 1.015014],
+      "turn": [-1.570796, -0.7956712, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 10",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*0.5+(W-0.008)/4*0.27+0.004457-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 1.088724],
+      "turn": [-1.570796, -1.315386, -2.039567e-07],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 11",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*1.5+-((W-0.008)/4)*0.27+0.005789-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 1.017314],
+      "turn": [-1.570796, 0.8044645, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 12",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*1.5+(W-0.008)/4*0.27+0.005538-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 1.092423],
+      "turn": [-1.570796, 2.896862, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 5},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 13",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*2.5+-((W-0.008)/4)*0.27+-0.003543-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 1.020525],
+      "turn": [-1.570796, 0.373856, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 14",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*2.5+(W-0.008)/4*0.27+0.005599-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 1.08939],
+      "turn": [-1.570796, 0.6704876, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 15",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*3.5+-((W-0.008)/4)*0.27+-0.001666-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 1.016166],
+      "turn": [-1.570797, -1.042204, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 16",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*3.5+(W-0.008)/4*0.27+-0.005218-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 1.091825],
+      "turn": [-1.570796, -1.892535, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "batten 3",
+      "on": "leaf",
+      "at": ["=0-(-W/2-0.013)", "=-D/2+0.002-0.012-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": "=W-0.06", "Width": 0.135, "Thickness": 0.024, "Edge radius": 0.005, "Seed": 30, "Edge wear": 0.7, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "nail 17",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*0.5+-((W-0.008)/4)*0.27+-0.005959-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28+-0.036+-0.001297"],
+      "turn": [-1.570796, 2.025758, 1.015565e-07],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 18",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*0.5+(W-0.008)/4*0.27+-0.002281-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28+0.036+-0.000154"],
+      "turn": [-1.570796, 1.142892, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 19",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*1.5+-((W-0.008)/4)*0.27+-0.00221-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28+-0.036+0.001637"],
+      "turn": [-1.570796, -3.022052, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 20",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*1.5+(W-0.008)/4*0.27+-0.005316-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28+0.036+-0.003817"],
+      "turn": [-1.570796, 0.15956, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 5},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 21",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*2.5+-((W-0.008)/4)*0.27+0.002998-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28+-0.036+-0.003855"],
+      "turn": [-1.570796, 0.9773334, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 22",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*2.5+(W-0.008)/4*0.27+0.003453-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28+0.036+0.000628"],
+      "turn": [-1.570796, -2.299639, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 23",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*3.5+-((W-0.008)/4)*0.27+-0.005891-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28+-0.036+-0.002553"],
+      "turn": [-1.570796, -0.2934463, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "nail 24",
+      "on": "leaf",
+      "at": ["=-(W/2)+0.004+(W-0.008)/4*3.5+(W-0.008)/4*0.27+0.005462-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28+0.036+0.002046"],
+      "turn": [-1.570796, -1.234156, 0],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.0515, "Size 1": 0.013, "End 2": "Clenched", "Size 2": 0.014, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge strap 1",
+      "on": "leaf",
+      "at": ["=-W/2-0.013+W*0.605/2-(-W/2-0.013)", "=-D/2+0.002-0.024-(-D/2+0.002-0.024-0.005885-0.0045)", 0.26],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal strap",
+      "settings": {"Length": "=W*0.605", "Width": 0.042, "Thickness": 0.0045, "End 1": "Rolled", "Tip length": 0.07, "Pin width": 0.011},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 1 nail 1",
+      "on": "leaf",
+      "at": ["=-W/2-0.013+W*0.605/2-W*0.605/2+0.075-(-W/2-0.013)", "=-D/2+0.002-0.024-0.0045-(-D/2+0.002-0.024-0.005885-0.0045)", 0.26],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.04, "Size 1": 0.015},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 1 nail 2",
+      "on": "leaf",
+      "at": ["=-W/2-0.013+W*0.605/2-W*0.605/2+0.075+(W*0.605-0.15)/3-(-W/2-0.013)", "=-D/2+0.002-0.024-0.0045-(-D/2+0.002-0.024-0.005885-0.0045)", 0.26],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.04, "Size 1": 0.015, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 1 nail 3",
+      "on": "leaf",
+      "at": ["=-W/2-0.013+W*0.605/2-W*0.605/2+0.075+2*(W*0.605-0.15)/3-(-W/2-0.013)", "=-D/2+0.002-0.024-0.0045-(-D/2+0.002-0.024-0.005885-0.0045)", 0.26],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.04, "Size 1": 0.015, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 1 nail 4",
+      "on": "leaf",
+      "at": ["=-W/2-0.013+W*0.605/2-W*0.605/2+0.075+3*(W*0.605-0.15)/3-(-W/2-0.013)", "=-D/2+0.002-0.024-0.0045-(-D/2+0.002-0.024-0.005885-0.0045)", 0.26],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.04, "Size 1": 0.015, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 1 pin",
+      "at": ["=-W/2-0.013", "=-D/2+0.002-0.024-0.005885-0.0045", 0.256],
+      "x": [0, 0, 1],
+      "y": [1, 0, 0],
+      "part": "Metal bar",
+      "settings": {"Shape": "Straight", "Length": 0.066, "Bar width": 0.0098, "End 1": "Cut"},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 1 spike",
+      "at": ["=-W/2-0.013", "=-D/2+0.002-0.024-0.005885-0.0045+0.046", 0.2315],
+      "x": [0, 1, 0],
+      "y": [1, 0, 0],
+      "part": "Metal bar",
+      "settings": {"Shape": "Straight", "Section": "Square", "Bar width": 0.0125, "End 2": "Point", "Point length": 0.03, "Seed": 5},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge strap 2",
+      "on": "leaf",
+      "at": ["=-W/2-0.013+W*0.605/2-(-W/2-0.013)", "=-D/2+0.002-0.024-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal strap",
+      "settings": {"Length": "=W*0.605", "Width": 0.042, "Thickness": 0.0045, "End 1": "Rolled", "Tip length": 0.07, "Seed": 2, "Pin width": 0.011},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 2 nail 1",
+      "on": "leaf",
+      "at": ["=-W/2-0.013+W*0.605/2-W*0.605/2+0.075-(-W/2-0.013)", "=-D/2+0.002-0.024-0.0045-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.04, "Size 1": 0.015},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 2 nail 2",
+      "on": "leaf",
+      "at": ["=-W/2-0.013+W*0.605/2-W*0.605/2+0.075+(W*0.605-0.15)/3-(-W/2-0.013)", "=-D/2+0.002-0.024-0.0045-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.04, "Size 1": 0.015, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 2 nail 3",
+      "on": "leaf",
+      "at": ["=-W/2-0.013+W*0.605/2-W*0.605/2+0.075+2*(W*0.605-0.15)/3-(-W/2-0.013)", "=-D/2+0.002-0.024-0.0045-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.04, "Size 1": 0.015, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 2 nail 4",
+      "on": "leaf",
+      "at": ["=-W/2-0.013+W*0.605/2-W*0.605/2+0.075+3*(W*0.605-0.15)/3-(-W/2-0.013)", "=-D/2+0.002-0.024-0.0045-(-D/2+0.002-0.024-0.005885-0.0045)", "=H-0.28"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.04, "Size 1": 0.015, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 2 pin",
+      "at": ["=-W/2-0.013", "=-D/2+0.002-0.024-0.005885-0.0045", "=H-0.28-0.004"],
+      "x": [0, 0, 1],
+      "y": [1, 0, 0],
+      "part": "Metal bar",
+      "settings": {"Shape": "Straight", "Length": 0.066, "Bar width": 0.0098, "End 1": "Cut", "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "hinge 2 spike",
+      "at": ["=-W/2-0.013", "=-D/2+0.002-0.024-0.005885-0.0045+0.046", "=H-0.28-0.0285"],
+      "x": [0, 1, 0],
+      "y": [1, 0, 0],
+      "part": "Metal bar",
+      "settings": {"Shape": "Straight", "Section": "Square", "Bar width": 0.0125, "End 2": "Point", "Point length": 0.03, "Seed": 6},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "latch handle",
+      "on": "leaf",
+      "at": ["=W/2-0.072-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.9623],
+      "x": [-1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal latch",
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "latch press",
+      "on": "leaf",
+      "at": ["=W/2-0.072-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 1.0453],
+      "x": [-1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal latch",
+      "settings": {"Part": "Thumb press", "Door thickness": 0.052},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "latch handle nail 1",
+      "on": "leaf",
+      "at": ["=W/2-0.072-(-W/2-0.013)", "=-D/2+0.002+0.028+0.003-(-D/2+0.002-0.024-0.005885-0.0045)", 0.8643],
+      "x": [1, 0, 0],
+      "y": [0, 0, -1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.026, "Shaft width": 0.003, "Size 1": 0.0085, "Height 1": 0.003, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "latch handle nail 2",
+      "on": "leaf",
+      "at": ["=W/2-0.072-0.0095-(-W/2-0.013)", "=-D/2+0.002+0.028+0.003-(-D/2+0.002-0.024-0.005885-0.0045)", 1.0543],
+      "x": [1, 0, 0],
+      "y": [0, 0, -1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.026, "Shaft width": 0.003, "Size 1": 0.0085, "Height 1": 0.003, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "latch bar",
+      "on": "leaf",
+      "at": ["=W/2+0.017-0.245-(-W/2-0.013)", "=-D/2+0.002-0.024-(-D/2+0.002-0.024-0.005885-0.0045)", 1.059],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal latch",
+      "settings": {"Part": "Bar", "Bar length": 0.245},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "latch bar pin",
+      "on": "leaf",
+      "at": ["=W/2+0.017-0.245-(-W/2-0.013)", "=-D/2+0.002-0.024-0.0068-(-D/2+0.002-0.024-0.005885-0.0045)", 1.059],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.034, "Shaft width": 0.005, "Size 1": 0.014},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "latch keeper",
+      "on": "leaf",
+      "at": ["=W/2-0.072+0.03-(-W/2-0.013)", "=-D/2+0.002-0.024-(-D/2+0.002-0.024-0.005885-0.0045)", 1.059],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal latch",
+      "settings": {"Part": "Keeper"},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "latch catch",
+      "at": ["=W/2+0.012", "=-D/2+0.002-0.024", 1.0574],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal latch",
+      "settings": {"Part": "Catch"},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "lock plate",
+      "on": "leaf",
+      "at": ["=W/2-0.072-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.74],
+      "x": [-1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Metal lock",
+      "settings": {"Cover swing": 0.35, "Outline": "Rounded", "Height": 0.12, "Width": 0.06},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "keyhole cutter",
+      "on": "leaf",
+      "at": ["=W/2-0.072-(-W/2-0.013)", "=-D/2+0.002+0.028-(-D/2+0.002-0.024-0.005885-0.0045)", 0.74],
+      "x": [-1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Keyhole cutter",
+      "settings": {"Depth": 0.12},
+      "materials": {"Material": "Oak"},
+      "cutter": true
+    },
+    {
+      "name": "left side of the frame",
+      "at": ["=-(W/2+0.019)", 0, "=H/2"],
+      "x": [0, 0, 1],
+      "y": [0, 1, 0],
+      "part": "Wooden board",
+      "settings": {"Detail": "Standard", "Length": "=H+0.004", "Width": "=D", "Thickness": 0.038, "Edge radius": 0.0022, "Seed": 11, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Half-weathered pine", "End grain": "Half-weathered pine end grain"},
+      "then": [{"part": "Weather side", "settings": {"Assembly": {"assembly": "itself"}, "Start": "=-D/2+0.002+0.028"}}]
+    },
+    {
+      "name": "left stop",
+      "at": ["=-(W/2-0.007)", "=-D/2+0.002+0.028+0.0025+0.015", "=H/2"],
+      "x": [0, 0, 1],
+      "y": [0, 1, 0],
+      "part": "Wooden board",
+      "settings": {"Detail": "Standard", "Length": "=H-0.001", "Width": 0.03, "Thickness": 0.014, "Edge radius": 0.0022, "Seed": 21, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Weathered pine", "End grain": "Weathered pine end grain"}
+    },
+    {
+      "name": "left inside trim",
+      "at": ["=-(W/2+0.003+0.0475)", "=-(D/2)-0.0095", "=H/2+0.005"],
+      "x": [0, 0, 1],
+      "y": [-1, 0, 0],
+      "part": "Wooden board",
+      "settings": {"Length": "=H+0.01", "Width": 0.095, "Thickness": 0.019, "Edge radius": 0.003, "Seed": 31, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "left outside trim",
+      "at": ["=-(W/2+0.006+0.0475)", "=D/2+0.0095", "=H/2+0.005"],
+      "x": [0, 0, -1],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {"Length": "=H+0.01", "Width": 0.095, "Thickness": 0.019, "Edge radius": 0.003, "Seed": 31, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Weathered pine", "End grain": "Weathered pine end grain"}
+    },
+    {
+      "name": "right side of the frame",
+      "at": ["=W/2+0.019", 0, "=H/2"],
+      "x": [0, 0, -1],
+      "y": [0, 1, 0],
+      "part": "Wooden board",
+      "settings": {"Detail": "Standard", "Length": "=H+0.004", "Width": "=D", "Thickness": 0.038, "Edge radius": 0.0022, "Seed": 11, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Half-weathered pine", "End grain": "Half-weathered pine end grain"},
+      "then": [{"part": "Weather side", "settings": {"Assembly": {"assembly": "itself"}, "Start": "=-D/2+0.002+0.028"}}]
+    },
+    {
+      "name": "right stop",
+      "at": ["=W/2-0.007", "=-D/2+0.002+0.028+0.0025+0.015", "=H/2"],
+      "x": [0, 0, -1],
+      "y": [0, 1, 0],
+      "part": "Wooden board",
+      "settings": {"Detail": "Standard", "Length": "=H-0.001", "Width": 0.03, "Thickness": 0.014, "Edge radius": 0.0022, "Seed": 21, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Weathered pine", "End grain": "Weathered pine end grain"}
+    },
+    {
+      "name": "right inside trim",
+      "at": ["=W/2+0.003+0.0475", "=-(D/2)-0.0095", "=H/2+0.005"],
+      "x": [0, 0, -1],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {"Length": "=H+0.01", "Width": 0.095, "Thickness": 0.019, "Edge radius": 0.003, "Seed": 31, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "right outside trim",
+      "at": ["=W/2+0.006+0.0475", "=D/2+0.0095", "=H/2+0.005"],
+      "x": [0, 0, 1],
+      "y": [-1, 0, 0],
+      "part": "Wooden board",
+      "settings": {"Length": "=H+0.01", "Width": 0.095, "Thickness": 0.019, "Edge radius": 0.003, "Seed": 31, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Weathered pine", "End grain": "Weathered pine end grain"}
+    },
+    {
+      "name": "top of the frame",
+      "at": [0, 0, "=H+0.019+0.002"],
+      "part": "Wooden board",
+      "settings": {"Detail": "Standard", "Length": "=W+0.076", "Width": "=D", "Thickness": 0.038, "Edge radius": 0.0022, "Seed": 15, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Half-weathered pine", "End grain": "Half-weathered pine end grain"},
+      "then": [{"part": "Weather side", "settings": {"Assembly": {"assembly": "itself"}, "Start": "=-D/2+0.002+0.028"}}]
+    },
+    {
+      "name": "top stop",
+      "at": [0, "=-D/2+0.002+0.028+0.0175", "=H-0.006"],
+      "part": "Wooden board",
+      "settings": {"Detail": "Standard", "Length": "=W-0.029", "Width": 0.03, "Thickness": 0.014, "Edge radius": 0.0022, "Seed": 25, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Weathered pine", "End grain": "Weathered pine end grain"}
+    },
+    {
+      "name": "top inside trim",
+      "at": [0, "=-(D/2)-0.011", "=H+0.0105+0.0525"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": "=W+0.24", "Width": 0.105, "Edge radius": 0.003, "Seed": 35, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "top outside trim",
+      "at": [0, "=D/2+0.011", "=H+0.0105+0.0525"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": "=W+0.24", "Width": 0.105, "Edge radius": 0.003, "Seed": 35, "Edge wear": 0.55, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Weathered pine", "End grain": "Weathered pine end grain"}
+    },
+    {
+      "name": "threshold",
+      "at": [0, 0.012, -0.0215],
+      "part": "Wooden board",
+      "settings": {"Length": "=W+0.02", "Width": "=D+0.06", "Thickness": 0.04, "Edge radius": 0.007, "Seed": 55, "Edge wear": 0.95, "Knocks": 0.6, "Warp": 0.08, "Tool marks": 0.6},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    }
+  ],
+ "ready_made": [
+  {"name": "Plank door"}
+ ]
+}
