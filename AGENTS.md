@@ -17,7 +17,7 @@ An adjustable oak plank door for Blender, with its frame, strap hinges, thumb la
 - **Collection:** `Plank door`. Its empty has the same name, and every piece is its child.
 - **Origin:** the middle of the threshold's top, in the middle of the wall's thickness. X runs across and Z is up.
 - **Outdoors is +Y,** and the door opens into the room, towards -Y. The hinges are at -X.
-- **To open it,** use `Open`. In a ready-made version, turn `Plank door, leaf` round Z, from 0 to -1.92 radians. Nothing stops it going further.
+- **To open it,** use `Open`. In a ready-made version, turn `Plank door, leaf`. The `motion` property on it says how far it can go.
 - **Objects:** `Plank door, <piece>`. For example, `Plank door, board 1`, `Plank door, latch bar` and `Plank door, nail 12`.
 - **Identical pieces share a mesh** in ready-made versions. Make one single-user before editing it.
 - **UVs:** `UVMap`, where 1 unit is 1 metre.
